@@ -4,12 +4,12 @@
         <title>Kite</title>
         <item>
             <title>0.1.0</title>
-            <pubDate>Mon, 21 Dec 2026 17:54:26 +0800</pubDate>
-            <sparkle:version>223</sparkle:version>
+            <pubDate>Mon, 21 Dec 2026 19:49:28 +0800</pubDate>
+            <sparkle:version>224</sparkle:version>
             <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/zjywill/Kite_Release/releases/download/v0.1.0-beta.107-arm64/Kite-0.1.0-beta.107-arm64.zip" length="52542185" type="application/octet-stream" sparkle:edSignature="FEjvr1zcl0i7bsx1HscJyhv4DTunzimL8ukg5i4I7bUQi85wfGvM2j4zcJa+zucxlBxiHNnoK1TwL+VqjvL1Dg=="/>
+            <enclosure url="https://github.com/zjywill/Kite_Release/releases/download/v0.1.0-beta.108-arm64/Kite-0.1.0-beta.108-arm64.zip" length="52730787" type="application/octet-stream" sparkle:edSignature="fm2p0J60cecapzkfxllYVQYXT0jvNsYoQyD3xNrAN2Cd28oUF9FRke3bt7Mn1l5+qDLSewhAIeawUOGS0tckDA=="/>
         </item>
     </channel>
 </rss>
